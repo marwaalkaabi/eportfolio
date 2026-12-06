@@ -2,7 +2,7 @@
 
 ## Module Overview
 
-This portfolio records work across Units 1–7 of Visualising Data at the University of Essex Online. It includes a published discussion contribution and AI-assisted practical analyses prepared for this portfolio. The evidence images show the actual outputs of the analyses. The data and code used for the practical work are described under [Reproducibility](#reproducibility).
+This portfolio records work across Units 1–12 of Visualising Data at the University of Essex Online. It includes a published discussion contribution and AI-assisted practical analyses prepared for this portfolio. The evidence images show the actual outputs of the analyses. The data and code used for the practical work are described under [Reproducibility](#reproducibility).
 
 ## Unit 1 – Principles of Data Visualisation
 
@@ -133,6 +133,92 @@ Standardising features before distance-based analysis, interpreting explained va
 ### Evidence
 
 ![USArrests PCA scores coloured by k-means group and Ward hierarchical dendrogram](visualising-data/unit-7.png)
+
+## Unit 8 – Data Visualisation with Python
+
+### What I Learned
+
+The same flight hierarchy can support two different questions. An interactive sunburst shows how the total is divided by origin airport and then by carrier. The outer ring retains the parent airport's context, and users can click to inspect a branch. Comparing similarly sized arcs across branches is difficult, particularly with many carrier labels. I used a sorted horizontal bar chart as the static alternative because all bars start at a common baseline and can be compared directly. The static chart intentionally shows the eight largest combinations and loses the hierarchy shown in the interactive version.
+
+The programming assessment also explored class imbalance and the value of metrics beyond accuracy. The assessment materials are recorded separately from this public exercise.
+
+### Skills Developed
+
+Comparing hierarchical and common-baseline charts, communicating subset selection, and matching an interactive control to a particular analysis task.
+
+### Evidence
+
+![Sorted static comparison of the eight busiest airport and carrier combinations](visualising-data/unit-8.png)
+
+[Interactive sunburst HTML](visualising-data/unit-8-sunburst.html) · [Plotly sunburst documentation for R](https://plotly.com/r/sunburst-charts/). The published example was generated with Plotly in Python.
+
+## Unit 9 – Designing a Dashboard
+
+### What I Learned
+
+The Plotly development activity used the course's historical blood-pressure dataset. Two completed tasks were calculating the mean systolic and diastolic values by ISO group and assigning a descriptive flag where mean systolic pressure was at least 130 mmHg. There were 200 groups with a mean systolic value. The resulting chart shows 34 at or above the exercise threshold and 166 below it. This is a count of ISO groups after aggregation and does not estimate individual prevalence or diagnosis.
+
+For the dashboard design draft, the audience is an airport operations planning team comparing departure delays across New York airports. The proposed analytical dashboard puts data coverage and headline measures at the top, then a monthly trend and delay distribution for context. Airport comparisons and a heatmap help locate periods that warrant investigation. The carrier detail belongs beneath the charts so that comparisons can be investigated without losing the overview. This is a design draft using the public nycflights13 teaching dataset for the prototype.
+
+### Skills Developed
+
+Aggregating data before classification, identifying a dashboard audience, defining key measures and sketching the order of information.
+
+### Evidence
+
+![Wireframe showing airport filters, metrics, chart placement and the detail section](visualising-data/unit-9-wireframe.png)
+
+[Blood-pressure exercise output showing the aggregated split](visualising-data/unit-9.png)
+
+## Unit 10 – Introduction to Tableau
+
+### What I Learned
+
+The portfolio practical demonstrates the concepts of grouping, sorting and formatting. I grouped observed departure delays by airport and sorted by mean delay. Newark (EWR) averaged 15.1 minutes, JFK averaged 12.1 minutes and LaGuardia (LGA) averaged 10.3 minutes. The corresponding medians were −1, −1 and −3 minutes. The gap between the mean and median explains why the dashboard should show a distribution alongside its summary. Direct axis labels make the units clear, and different marks distinguish means and medians.
+
+### Skills Developed
+
+Grouping and sorting an operational metric, choosing appropriate numerical formatting and contrasting summary measures.
+
+### Evidence
+
+![Airport departure delays as sorted mean bars and median markers](visualising-data/unit-10.png)
+
+The portfolio exercise was implemented in Python. A Tableau training workbook has not been recorded as completed here.
+
+## Unit 11 – Building an Interactive Dashboard
+
+### What I Learned
+
+The dashboard implements the Unit 9 wireframe. The airport selector updates the measures and all four charts. A click on the monthly trend, or selection of a month from the equivalent dropdown, displays the carrier-level counts and late percentages for that month. The four plots are a trend line, a binned delay distribution, a bar comparison and a heatmap. The dashboard uses 336,776 scheduled records, including 328,521 with a reported departure delay. Among the observed records, 72,914 departures were at least 15 minutes late. Missing departure-delay records are excluded from late-rate denominators and remain visible in the coverage figures.
+
+### Skills Developed
+
+Coordinating filters and chart actions, retaining an accessible dropdown equivalent, and linking summary indicators to an operational drill-down.
+
+### Evidence
+
+![Four dashboard charts generated from the NYC departure data](visualising-data/unit-11.png)
+
+[Interactive dashboard on GitHub Pages](https://marwaalkaabi.github.io/eportfolio/visualising-data/unit-11-dashboard.html) · [Dashboard HTML file](visualising-data/unit-11-dashboard.html). This is a Plotly implementation of the course's dashboard interaction concepts. No Tableau workbook or Tableau Public publication is claimed.
+
+## Unit 12 – Best Practice in Data Visualisation
+
+### What I Learned
+
+The dashboard review focused on whether the reader could trace the late percentage back to its denominator and use the chart actions without relying on mouse hover. The operational charts use consistent units and a clear 15-minute threshold. The dashboard shows missing-delay coverage separately, offers a month dropdown for the drill-down and reports observed counts for each carrier. A single year of historical data supports comparison within the sample. It does not support causal claims about particular airports or forecasts about current operations.
+
+### Formative Reflection – VR and AR
+
+In a future analytics role, I would consider augmented reality for a task where the location of an observation matters. For an airport operations team, a tablet view could place counts or alerts beside terminal zones while a supervisor is already inspecting the site. Seeing the information in its physical context could reduce the need to translate an airport map into a location. A virtual environment could be useful for rehearsal, such as reviewing how a gate disruption might affect surrounding areas before the team meets to discuss a response.
+
+The current departure dashboard serves a different type of work. Comparing monthly rates or reading exact carrier counts is easier with labelled 2D charts and a table. I would retain that view for routine comparisons and introduce an immersive view only where spatial context changes a decision. An overlay should label its time window and data source, give a clear indication of stale or missing information and avoid obscuring surroundings.
+
+I would test a prototype against the existing dashboard using the same route-finding and incident-review tasks. I would measure completion time, incorrect interpretations and how often users need assistance. The trial should also include an accessible desktop version for users who cannot use the headset or tablet interaction. I would expand the system only if it improved performance on a spatial task while keeping the information legible, accessible and safe to use.
+
+### Evidence and Assessment Status
+
+The linked dashboard and wireframe are portfolio evidence. The graded Dashboard Presentation and Individual Reflection are tracked separately. This entry records the formative AR/VR exercise and the dashboard review. It does not represent an audio recording, personal assessment reflection or submission to the learning platform.
 
 ## Reproducibility
 
