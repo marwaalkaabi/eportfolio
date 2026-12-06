@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visualising Data Module</title><style>body{font-family:Arial,sans-serif;max-width:900px;margin:35px auto;padding:0 22px;line-height:1.65;color:#25354b}h1,h2{color:#183d64}h2{border-bottom:1px solid #d8e1eb;padding-bottom:6px}a{color:#1264a3}nav{padding:12px;background:#f2f6fb;border-radius:8px}nav a{margin-right:18px}img{max-width:100%;height:auto}table{width:100%;border-collapse:collapse}th,td{padding:.45rem;border:1px solid #d8e1eb;text-align:left}</style></head><body><nav aria-label="Portfolio"><a href="index.html">Portfolio</a></nav><main><h1 id="visualising-data-module">Visualising Data Module</h1>
+<h2 id="module-overview">Module Overview</h2>
+<p>This portfolio records work across Units 1–7 of Visualising Data at the University of Essex Online. It includes a published discussion contribution and AI-assisted practical analyses prepared for this portfolio. The evidence images show the actual outputs of the analyses. The data and code used for the practical work are described under <a href="#reproducibility">Reproducibility</a>.</p>
+<h2 id="unit-1-principles-of-data-visualisation">Unit 1 – Principles of Data Visualisation</h2>
+<h3 id="what-i-learned">What I Learned</h3>
+<p>The historical S&amp;P 500 tax-rate graphic uses horizontal position for effective tax rate and circle size for company market capitalisation. Separating these two encodings helps answer two different questions: which companies had lower rates, and which companies were larger. A sorted bar chart makes comparisons among a small set of selected companies easier, while the original interactive graphic provides industry and company context.</p>
+<p>The published combined rate for 2007–2012 was 29.1%. Selected examples included Amazon at 6%, Verizon at 9%, Apple at 14% and Google at 17%. Energy companies featured prominently by <strong>absolute tax paid</strong>, which is a separate measure from rate. Credits, deductions and the location or timing of earnings can affect effective rates. The chart cannot establish which factor explains a specific company's result. It also reports unavailable individual rates for some firms with losses, so missing rates need their own category.</p>
+<h3 id="skills-developed">Skills Developed</h3>
+<p>Comparing marks and visual channels, selecting a chart for a comparison task, and distinguishing a rate from an absolute amount.</p>
+<h3 id="evidence">Evidence</h3>
+<p><img alt="Selected historical corporate effective tax rates and combined benchmark" src="visualising-data/unit-1.png" /></p>
+<p>Bostock, M., Ericson, M., Leonhardt, D. and Marsh, B. (2013) <em>Across U.S. Companies, Tax Rates Vary Greatly</em>. The New York Times. <a href="https://media.neurips.cc/Conferences/NIPS2018/Slides/Visualization_for_ML.pdf">Graphic reproduced in the Visualisation for ML lecture</a>.</p>
+<h2 id="unit-2-principles-of-data-visualisation-and-collaborative-discussion">Unit 2 – Principles of Data Visualisation and Collaborative Discussion</h2>
+<h3 id="what-i-learned_1">What I Learned</h3>
+<p>My initial forum post compared two decision tasks: finding a low fare and discovering where an airline flies. The comparison below summarises the design evaluation from that discussion. Airline prices and interfaces change over time.</p>
+<table>
+<thead>
+<tr>
+<th>Aspect</th>
+<th>Ryanair Fare Finder</th>
+<th>easyJet Route Map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attributes</td>
+<td>Departure, destination, dates and fare</td>
+<td>Airports, destinations and route availability</td>
+</tr>
+<tr>
+<td>Main task</td>
+<td>Find and compare offers</td>
+<td>Explore destinations and connections geographically</td>
+</tr>
+<tr>
+<td>Marks and channels</td>
+<td>Cards, labels and price numerals organised for scanning</td>
+<td>Airport points and route connections placed geographically</td>
+</tr>
+<tr>
+<td>Colour</td>
+<td>Brand accents highlight important controls and offers</td>
+<td>Orange accents draw attention to airports and interface controls</td>
+</tr>
+<tr>
+<td>Strength</td>
+<td>Price is easy to find across offers</td>
+<td>Geographic context helps users discover routes</td>
+</tr>
+<tr>
+<td>Limitation</td>
+<td>Fare comparison needs consistent dates and inclusions</td>
+<td>A map alone makes side-by-side fare comparison difficult</td>
+</tr>
+<tr>
+<td>Design improvement</td>
+<td>Show dates and baggage assumptions alongside each fare</td>
+<td>Allow routes to be pinned in a linked comparison panel</td>
+</tr>
+</tbody>
+</table>
+<h3 id="skills-developed_1">Skills Developed</h3>
+<p>Translating user goals into comparison and exploration tasks, and relating interface marks to those tasks.</p>
+<h3 id="evidence_1">Evidence</h3>
+<p>The initial comparison and a follow-up explaining route selection and fare details were posted in the course forum. The figure below is an original illustration of the two design patterns using example prices.</p>
+<p><img alt="Original fare-first and route-first comparison diagram" src="visualising-data/unit-2.png" /></p>
+<p>Sources: <a href="https://www.ryanair.com/gb/en/fare-finder">Ryanair Fare Finder</a>, <a href="https://www.easyjet.com/en/routemap">easyJet Route Map</a> and Munzner, T. (2014) <em>Visualization Analysis and Design</em>. CRC Press.</p>
+<h2 id="unit-3-data-visualisation-activities">Unit 3 – Data Visualisation Activities</h2>
+<h3 id="what-i-learned_2">What I Learned</h3>
+<p>The practical exercise uses the 234 vehicle records in the ggplot2 mpg dataset. A scatterplot shows engine displacement against highway fuel economy and uses colour to distinguish drive types. The fitted lines show a downward relationship within the displayed groups, while the points reveal overlap and exceptions hidden by the fitted trends. The group-specific lines should only be read over the observed displacement range.</p>
+<p>The discussion follow-up addresses a peer's point about hover. Hover works for quick inspection, while a selectable route card can keep details visible for touch and keyboard users. For comparison, cards should share the same date and fare assumptions. A second feedback note addresses the group design question: filtering by an origin can reduce clutter, while a visible destination list preserves options for travellers who are still exploring. These are portfolio notes and no peer replies were posted as part of this update.</p>
+<h3 id="skills-developed_2">Skills Developed</h3>
+<p>Mapping continuous and categorical variables to different channels, interpreting grouped trends, and evaluating accessible interactions.</p>
+<h3 id="evidence_2">Evidence</h3>
+<p><img alt="Scatterplot and fitted lines for highway fuel economy by drive type" src="visualising-data/unit-3.png" /></p>
+<p>The seminar concepts are demonstrated using Python and the original ggplot2 teaching dataset. <a href="https://r4ds.hadley.nz/data-visualize">R for Data Science, Data visualisation</a>.</p>
+<h2 id="unit-4-reading-organising-and-writing-data">Unit 4 – Reading, Organising and Writing Data</h2>
+<h3 id="what-i-learned_3">What I Learned</h3>
+<p>The import exercise takes separate wide tables of reported cases and population. Reshaping each table into country–year records makes the observation unit explicit. A one-to-one join on country and year produced six rows. Each rate uses the matching population for its country and year, and re-importing the exported CSV reproduced the tidy table.</p>
+<p>The discussion synthesis returns to the original distinction between comparing fares and exploring destinations. It incorporates feedback on tooltips, comparable prices and accessible controls. The proposal is to keep the route map as an overview, let users select a route with a visible control, and show selected routes side by side in a panel. Each row should give the same fare basis, travel date and baggage conditions. A persistent panel helps compare more than one route without asking users to remember disappearing tooltips. The trade-off is screen space, especially on phones, where a collapsible panel can keep the map usable. This synthesis is documented here as a portfolio activity.</p>
+<h3 id="skills-developed_3">Skills Developed</h3>
+<p>Reshaping and joining data, validating key uniqueness, verifying CSV output, and synthesising feedback into a design proposal.</p>
+<h3 id="evidence_3">Evidence</h3>
+<p><img alt="Country-year rates calculated after reshaping and joining the cases and population tables" src="visualising-data/unit-4.png" /></p>
+<p><a href="visualising-data/unit-4-tidy-output.csv">Exported tidy CSV</a>. Discussion design reference: <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2</a>.</p>
+<h2 id="unit-5-data-transformation-exploratory-analysis-and-plotly">Unit 5 – Data Transformation, Exploratory Analysis and Plotly</h2>
+<h3 id="what-i-learned_4">What I Learned</h3>
+<p>The departure-delay exercise grouped the 2013 New York City flights by month and compared the mean with the median. The data contain 336,776 scheduled records and 328,521 observed departure-delay values. The mean is consistently above the median in the figure, which is consistent with long positive delays pulling up the average. Missing delay values were excluded from the summaries and the observed counts were retained.</p>
+<p>The Plotly exercise compares a regression view with a PCA score view using 900 sampled flights with complete values. A fitted line makes the distance–air-time trend easy to see. A scatterplot also shows exceptions that a line alone would hide. Colour in the PCA view shows arrival delay on a continuous scale, and hover gives readers access to individual point values.</p>
+<h3 id="skills-developed_4">Skills Developed</h3>
+<p>Aggregating and checking missingness, distinguishing typical values from averages affected by large delays, and designing interactive regression and PCA views.</p>
+<h3 id="evidence_4">Evidence</h3>
+<p><img alt="Monthly departure-delay summaries and a regression view of flight distance and air time" src="visualising-data/unit-5.png" /></p>
+<p><a href="https://marwaalkaabi.github.io/eportfolio/visualising-data/unit-5-plotly.html">Interactive Plotly result</a> · <a href="visualising-data/unit-5-plotly.html">HTML source</a></p>
+<h2 id="unit-6-visualising-classification-models">Unit 6 – Visualising Classification Models</h2>
+<h3 id="what-i-learned_5">What I Learned</h3>
+<p>The classification practical uses two distinct datasets. The Smarket logistic regression trained on observations before 2005 and predicted market direction on the 2005 holdout from two lagged returns. It achieved 56.0% accuracy and ROC AUC of 0.558, indicating weak discrimination. The Carseats decision tree predicted whether sales exceeded eight units of the dataset's sales scale, excluding sales itself from the inputs. It achieved 78.0% accuracy and ROC AUC of 0.786 on its stratified holdout. These scores describe separate problems and cannot establish that the tree is the better algorithm on a common task.</p>
+<h3 id="skills-developed_5">Skills Developed</h3>
+<p>Designing a time-based holdout, avoiding target leakage, using ROC curves to interpret ranking, and using confusion matrices to inspect errors at the decision threshold.</p>
+<h3 id="evidence_5">Evidence</h3>
+<p><img alt="Held-out ROC curves for the Smarket logistic regression and Carseats decision tree" src="visualising-data/unit-6.png" /></p>
+<p><a href="visualising-data/unit-6-confusion.png">Held-out confusion matrices</a></p>
+<h2 id="unit-7-visualising-dimensionality-reduction-and-clustering">Unit 7 – Visualising Dimensionality Reduction and Clustering</h2>
+<h3 id="what-i-learned_6">What I Learned</h3>
+<p>The USArrests practical standardised four variables before PCA and clustering. The first two components explained approximately 62.0% and 24.7% of variance. The score plot displays the projection of k-means groups fitted in the full standardised four-variable space. With three groups the run assigned 16, 20 and 14 states. Ward hierarchical clustering gives a second view and shows the linkage distances at which groups merge. The clusters are descriptive and can change with the number of groups, the scaling or the linkage method.</p>
+<h3 id="skills-developed_6">Skills Developed</h3>
+<p>Standardising features before distance-based analysis, interpreting explained variance, and comparing a projected cluster plot with a dendrogram.</p>
+<h3 id="evidence_6">Evidence</h3>
+<p><img alt="USArrests PCA scores coloured by k-means group and Ward hierarchical dendrogram" src="visualising-data/unit-7.png" /></p>
+<h2 id="reproducibility">Reproducibility</h2>
+<p><a href="visualising-data/exercises.py">Python source for the practical outputs</a>. Run it with the path to a folder containing the CSV files below. The practical illustrations for the R seminar topics were run in Python using the corresponding public teaching datasets.</p>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>CSV files</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ggplot2</td>
+<td><a href="https://vincentarelbundock.github.io/Rdatasets/csv/ggplot2/mpg.csv">mpg</a></td>
+</tr>
+<tr>
+<td>tidyr</td>
+<td><a href="https://vincentarelbundock.github.io/Rdatasets/csv/tidyr/table4a.csv">table4a</a>, <a href="https://vincentarelbundock.github.io/Rdatasets/csv/tidyr/table4b.csv">table4b</a></td>
+</tr>
+<tr>
+<td>nycflights13</td>
+<td><a href="https://vincentarelbundock.github.io/Rdatasets/csv/nycflights13/flights.csv">flights</a></td>
+</tr>
+<tr>
+<td>ISLR</td>
+<td><a href="https://vincentarelbundock.github.io/Rdatasets/csv/ISLR/Smarket.csv">Smarket</a>, <a href="https://vincentarelbundock.github.io/Rdatasets/csv/ISLR/Carseats.csv">Carseats</a></td>
+</tr>
+<tr>
+<td>R datasets</td>
+<td><a href="https://vincentarelbundock.github.io/Rdatasets/csv/datasets/USArrests.csv">USArrests</a></td>
+</tr>
+</tbody>
+</table>
+<p>James, G., Witten, D., Hastie, T. and Tibshirani, R. (2021) <em>An Introduction to Statistical Learning with Applications in R</em>. 2nd edn. Springer.</p></main></body></html>

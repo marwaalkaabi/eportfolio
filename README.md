@@ -11,3 +11,5 @@
 
 
 [Deciphering Big Data Module](DecipheringBigData.md)
+
+[Visualising Data Module](VisualisingData.md)
