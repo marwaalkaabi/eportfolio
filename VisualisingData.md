@@ -174,17 +174,62 @@ Aggregating data before classification, identifying a dashboard audience, defini
 
 ### What I Learned
 
-The portfolio practical demonstrates the concepts of grouping, sorting and formatting. I grouped observed departure delays by airport and sorted by mean delay. Newark (EWR) averaged 15.1 minutes, JFK averaged 12.1 minutes and LaGuardia (LGA) averaged 10.3 minutes. The corresponding medians were −1, −1 and −3 minutes. The gap between the mean and median explains why the dashboard should show a distribution alongside its summary. Direct axis labels make the units clear, and different marks distinguish means and medians.
+March had the highest subscription rate, while July had the most subscriptions. This distinction matters when choosing between measures of response and volume.
 
 ### Skills Developed
 
-Grouping and sorting an operational metric, choosing appropriate numerical formatting and contrasting summary measures.
+Four worksheets were created in Tableau Public Web Authoring. The charts use two separate CSV sources.
 
-### Evidence
+The bank sample contains 500 campaign records from March to November 2010. The Period field includes the month number so that Tableau displays months in chronological order.
+
+### 01   Monthly subscription rate across nine months
+
+![01   Monthly subscription rate across nine months](visualising-data/Unit10_Trend.jpg)
+
+Subscribed Flag equals 1 for a subscription and 0 otherwise. Multiplying its average by 100 gives the percentage for each month. March had the highest rate at 67.19% (43 of 64). July had the largest number of subscriptions (49 of 74), despite its slightly lower rate of 66.22%.
+
+Across all records, the rate was 272 / 500 = 54.4%. Summing monthly percentages would give a meaningless total. The sample covers part of one year and cannot establish recurring seasonality.
+
+### 02   Bank subscriptions by occupation
+
+![02   Bank subscriptions by occupation](visualising-data/Unit10_Jobs.jpg)
+
+Sorting SUM(Subscribed Flag) in descending order puts administrative occupations first with 90 subscriptions. Technicians accounted for 51 and retired customers for 42. The ranking measures volume. Comparing response rates would also require the record count for each occupation.
+
+### 03   Superstore sales by category
+
+![03   Superstore sales by category](visualising-data/Unit10_Sales.jpg)
+
+The training source contains 9,994 order lines. Placing Category on Rows and SUM(Sales) on Columns produces three bars. Technology led with $836,154, ahead of Furniture ($742,000) and Office Supplies ($719,047). Labels show rounded US dollars.
+
+The two worksheets use the same chart type but different measures. Reading the axis and title together distinguishes a count of positive outcomes from a monetary total.
+
+### 04   Superstore profit by market and region
+
+![04   Superstore profit by market and region](visualising-data/Unit10_Markets.jpg)
+
+A Market field prepared before import groups East with South and West with Central. Nesting Region within Market in Tableau preserves each regional contribution. The West recorded the highest profit ($108,418), while Central recorded the lowest ($39,706).
+
+Using unrounded values, West and Central totalled $148,124.81 and East and South totalled $138,272.21. Their sum matches the source profit of $286,397.02. The pairs are practice groups, not official divisions.
+
+### Interface and formatting
+
+The screenshots show the data pane, field placement, mark types, labels and sorting. The monthly line preserves time order. The bars use descending order for comparisons of magnitude.
+
+### Distribution and publishing
+
+The workbook remained unpublished. The four screenshots preserve the web views for review. 
+
+### Data sources
+
+Tableau (2021) [Sample - Superstore.xls](https://www.tableau.com/sites/default/files/2021-05/Sample%20-%20Superstore.xls), Orders worksheet. Customer names and identifiers were excluded from the training extract.
+Moro, S., Rita, P. and Cortez, P. (2014) Bank Marketing. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306 (CC BY 4.0). A 500-record subset was used.
+
+### Additional Python exercise – airport delays
+
+The portfolio practical demonstrates the concepts of grouping, sorting and formatting. I grouped observed departure delays by airport and sorted by mean delay. Newark (EWR) averaged 15.1 minutes, JFK averaged 12.1 minutes and LaGuardia (LGA) averaged 10.3 minutes. The corresponding medians were −1, −1 and −3 minutes. The gap between the mean and median explains why the dashboard should show a distribution alongside its summary. Direct axis labels make the units clear, and different marks distinguish means and medians.
 
 ![Airport departure delays as sorted mean bars and median markers](visualising-data/unit-10.png)
-
-The portfolio exercise was implemented in Python. A Tableau training workbook has not been recorded as completed here.
 
 ## Unit 11 – Building an Interactive Dashboard
 
