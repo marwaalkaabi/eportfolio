@@ -231,17 +231,47 @@ The portfolio practical demonstrates the concepts of grouping, sorting and forma
 
 ![Airport departure delays as sorted mean bars and median markers](visualising-data/unit-10.png)
 
-## Unit 11 – Building an Interactive Dashboard
+## Unit 11 – Designing a Dashboard
 
-### What I Learned
+[Open the interactive bank dashboard](https://marwaalkaabi.github.io/eportfolio/visualising-data/Unit11_Bank.html) · [View the HTML file](visualising-data/Unit11_Bank.html)
 
-The dashboard implements the Unit 9 wireframe. The airport selector updates the measures and all four charts. A click on the monthly trend, or selection of a month from the equivalent dropdown, displays the carrier-level counts and late percentages for that month. The four plots are a trend line, a binned delay distribution, a bar comparison and a heatmap. The dashboard uses 336,776 scheduled records, including 328,521 with a reported departure delay. Among the observed records, 72,914 departures were at least 15 minutes late. Missing departure-delay records are excluded from late-rate denominators and remain visible in the coverage figures.
+### What I learned
 
-### Skills Developed
+The Tableau dashboard brings together the monthly trend from Unit 10, a distribution of age, subscription rates by occupation and a heatmap of contact channels. Each view uses the same 500 campaign records from March to November 2010.
+
+### 01   Tableau Web Authoring  /  All nine months
+
+![01   Tableau Web Authoring  /  All nine months](visualising-data/Unit11_Overview.jpg)
+
+The planning question is whether the busiest month also had the strongest response. March led on rate, with 43 subscriptions from 64 records (67.19%). July led on volume, with 49 from 74 (66.22%). Across the sample, 272 of 500 records resulted in a subscription (54.4%).
+
+The first layout squeezed the heatmap labels into narrow cells. Removing the separate colour legend made room for all 18 percentages. Direct labels allow the reader to check similar colours. The age chart shows record counts, while each of the other charts displays percentages.
+
+Selecting July on the line filters the other three Tableau charts while preserving the monthly trend. The seven visible age groups total 74 records. The eighth group, ages 88 to 97, has no observations in July.
+
+### 02   Tableau Web Authoring  /  July selected
+
+![02   Tableau Web Authoring  /  July selected](visualising-data/Unit11_July_Filter.jpg)
+
+The cellular rate was 70.31% (45 of 64), compared with 40% (4 of 10) for telephone. These groups differ in size and may differ in customer characteristics. The comparison alone cannot establish that changing the contact channel would improve results.
+
+Which occupation deserves attention? Services and unemployed both show 100%, based on four and one records respectively. Administrative workers contributed 16 subscriptions from 28 records. This is why the companion HTML view includes a table with counts alongside rates.
+
+Source: Moro, S., Rita, P. and Cortez, P. (2014) Bank Marketing. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306 (CC BY 4.0). Sampled and grouped for this exercise.
+
+### Design and testing
+
+The Tableau action filters linked views. The separate [offline companion](visualising-data/Unit11_Bank.html) follows the Unit 9 layout with four headline measures, a channel filter, a month selector, a detail table and Reset. In this version the month selection changes the table only, keeping the full-period charts available for comparison. All 30 month and channel combinations were checked against the sample.
+
+### Additional exercise – NYC departures in Plotly
+
+The airport selector updates the measures and all four charts. A click on the monthly trend, or selection of a month from the equivalent dropdown, displays the carrier-level counts and late percentages for that month. The four plots are a trend line, a binned delay distribution, a bar comparison and a heatmap. The dashboard uses 336,776 scheduled records, including 328,521 with a reported departure delay. Among the observed records, 72,914 departures were at least 15 minutes late. Missing departure-delay records are excluded from late-rate denominators and remain visible in the coverage figures.
+
+#### Skills developed
 
 Coordinating filters and chart actions, retaining an accessible dropdown equivalent, and linking summary indicators to an operational drill-down.
 
-### Evidence
+#### Evidence
 
 ![Four dashboard charts generated from the NYC departure data](visualising-data/unit-11.png)
 
